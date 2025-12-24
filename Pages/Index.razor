@@ -1,0 +1,21 @@
+﻿@page "/"
+
+<PageTitle>Index</PageTitle>
+
+<div class="container">
+    <Card SelectCar="selectCar" />
+    <div class="select-car">
+        <button class="black @(selectCar == 0 ? "select" : "")" @onclick="() => SelectCar(0)"></button>
+        <button class="red @(selectCar == -90 ? "select" : "")" @onclick="() => SelectCar(1)"></button>
+        <button class="silver @(selectCar == -180 ? "select" : "")" @onclick="() => SelectCar(2)"></button>
+        <button class="steel @(selectCar == -270 ? "select" : "")" @onclick="() => SelectCar(3)"></button>
+    </div>
+</div>
+
+@code {
+    int selectCar = 0;
+    private void SelectCar(int index)
+    {
+        selectCar = index * -90;
+    }
+}

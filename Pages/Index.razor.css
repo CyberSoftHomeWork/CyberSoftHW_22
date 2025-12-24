@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    height: 100vh;
+    margin: 200px 0;
+}
+
+.select-car {
+    display: flex;
+    justify-content: center;
+}
+
+.select-car button {
+    margin: 50px 8px;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    border: none;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    transition: transform 1.5s ease;
+}
+
+
+.black {
+    background-image: url("/img/icons/icon-black.jpg");
+}
+
+.red {
+    background-image: url("/img/icons/icon-red.jpg");
+}
+
+.silver {
+    background-image: url("/img/icons/icon-silver.jpg");
+}
+
+.steel {
+    background-image: url("/img/icons/icon-steel.jpg");
+}
+
+.select {
+    transform: scale(1.5);
+}

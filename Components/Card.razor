@@ -1,0 +1,12 @@
+<div class="scene">
+    <div class="cube" style="transform: rotateY(@($"{SelectCar}deg"));">
+        <img src="./img/products/black-car.jpg" class="face front">
+        <img src="/img/products/red-car.jpg" class="face right">
+        <img src="/img/products/silver-car.jpg" class="face back">
+        <img src="/img/products/steel-car.jpg" class="face left">
+    </div>
+</div>
+
+@code {
+    [Parameter] public int SelectCar { set; get; }
+}

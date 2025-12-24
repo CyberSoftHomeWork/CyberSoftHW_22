@@ -1,0 +1,69 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CyberSoftHW_22.bundle.scp.css",
+      "PackagePath": "staticwebassets\\CyberSoftHW_22.3s10vhlq1y.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\img\\icons\\icon-black.jpg",
+      "PackagePath": "staticwebassets\\img\\icons\\icon-black.jpg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\img\\icons\\icon-red.jpg",
+      "PackagePath": "staticwebassets\\img\\icons\\icon-red.jpg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\img\\icons\\icon-silver.jpg",
+      "PackagePath": "staticwebassets\\img\\icons\\icon-silver.jpg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\img\\icons\\icon-steel.jpg",
+      "PackagePath": "staticwebassets\\img\\icons\\icon-steel.jpg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\img\\products\\black-car.jpg",
+      "PackagePath": "staticwebassets\\img\\products\\black-car.jpg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\img\\products\\red-car.jpg",
+      "PackagePath": "staticwebassets\\img\\products\\red-car.jpg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\img\\products\\silver-car.jpg",
+      "PackagePath": "staticwebassets\\img\\products\\silver-car.jpg"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSoftHW_22\\wwwroot\\img\\products\\steel-car.jpg",
+      "PackagePath": "staticwebassets\\img\\products\\steel-car.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CyberSoftHW_22.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CyberSoftHW_22.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.CyberSoftHW_22.props",
+      "PackagePath": "build\\CyberSoftHW_22.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.CyberSoftHW_22.props",
+      "PackagePath": "buildMultiTargeting\\CyberSoftHW_22.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.CyberSoftHW_22.props",
+      "PackagePath": "buildTransitive\\CyberSoftHW_22.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
